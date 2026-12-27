@@ -105,3 +105,7 @@ rm ~/.config/i3 ~/.config/polybar
 ```
 
 This removes only the links. Rename your `*.bak-*` folders back to restore your old configs.
+
+## License
+
+[MIT](LICENSE)
